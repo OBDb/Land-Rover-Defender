@@ -1,6 +1,12 @@
 command_id: 751.759.222078|f=2020-
 test_cases:
 - expected_values:
+    DEFENDER_TP_RR: 2.82838
+  response: 7590562207800CE
+- expected_values:
+    DEFENDER_TP_RR: 2.85584
+  response: 7590562207800D0
+- expected_values:
     DEFENDER_TP_RR: 3.0206
   response: 7590562207800DC
 - expected_values:
