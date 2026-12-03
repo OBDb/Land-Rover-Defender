@@ -7,6 +7,9 @@ test_cases:
     DEFENDER_TT_FR: 15
   response: 75904622A0B41
 - expected_values:
+    DEFENDER_TT_FR: 16
+  response: 75904622A0B42
+- expected_values:
     DEFENDER_TT_FR: 24
   response: 75904622A0B4A
 - expected_values:
