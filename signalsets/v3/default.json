@@ -110,7 +110,7 @@
   "signals": [
     {"id": "DEFENDER_SUMP_OIL_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Sump oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "dbg": true, "cmd": {"22": "0417"}, "freq": 1, "filter": { "from": 2020 },
+{ "hdr": "7E0", "cmd": {"22": "0417"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "DEFENDER_DPF_REMAINING_VOLUME", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "liters" }, "name": "Diesel particulate filter remaining volume"}
   ]},
