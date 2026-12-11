@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2203E6
+test_cases:
+- expected_values:
+    DEFENDER_MEASURED_OIL_LEVEL: 80
+  response: 7E8046203E650
+- expected_values:
+    DEFENDER_MEASURED_OIL_LEVEL: 100
+  response: 7E8046203E664
+- expected_values:
+    DEFENDER_MEASURED_OIL_LEVEL: 109
+  response: 7E8046203E66D
+- expected_values:
+    DEFENDER_MEASURED_OIL_LEVEL: 115
+  response: 7E8046203E673
+- expected_values:
+    DEFENDER_MEASURED_OIL_LEVEL: 119
+  response: 7E8046203E677
+- expected_values:
+    DEFENDER_MEASURED_OIL_LEVEL: 121
+  response: 7E8046203E679
+- expected_values:
+    DEFENDER_MEASURED_OIL_LEVEL: 124
+  response: 7E8046203E67C
+- expected_values:
+    DEFENDER_MEASURED_OIL_LEVEL: 125
+  response: 7E8046203E67D

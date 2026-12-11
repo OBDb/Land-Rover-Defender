@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F410
+test_cases:
+- expected_values:
+    DEFENDER_MAF: 0
+  response: 7E80562F4100000
+- expected_values:
+    DEFENDER_MAF: 5.11
+  response: 7E80562F41001FF
+- expected_values:
+    DEFENDER_MAF: 85.77
+  response: 7E80562F4102181

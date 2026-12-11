@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F433
+test_cases:
+- expected_values:
+    DEFENDER_BARO: 96
+  response: 7E80462F43360
+- expected_values:
+    DEFENDER_BARO: 97
+  response: 7E80462F43361
+- expected_values:
+    DEFENDER_BARO: 98
+  response: 7E80462F43362
+- expected_values:
+    DEFENDER_BARO: 99
+  response: 7E80462F43363
+- expected_values:
+    DEFENDER_BARO: 100
+  response: 7E80462F43364

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.220599
+test_cases:
+- expected_values:
+    DEFENDER_TURBOCHARGER_T_TOO: 0
+  response: '7E80762059940000000'
+- expected_values:
+    DEFENDER_TURBOCHARGER_T_TOO: 0
+  response: '7E80762059940000001'
+- expected_values:
+    DEFENDER_TURBOCHARGER_T_TOO: 0
+  response: '7E80762059940000084'
+- expected_values:
+    DEFENDER_TURBOCHARGER_T_TOO: 0
+  response: '7E80762059940010000'
+- expected_values:
+    DEFENDER_TURBOCHARGER_T_TOO: 0
+  response: 7E807620599401100A4
+- expected_values:
+    DEFENDER_TURBOCHARGER_T_TOO: 0
+  response: '7E80762059950000004'

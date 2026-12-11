@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220429
+test_cases:
+- expected_values:
+    DEFENDER_FUEL_T_SENS: 17.9712
+  response: '7E8056204290480'
+- expected_values:
+    DEFENDER_FUEL_T_SENS: 23.9616
+  response: '7E8056204290600'
+- expected_values:
+    DEFENDER_FUEL_T_SENS: 27.7056
+  response: 7E80562042906F0
+- expected_values:
+    DEFENDER_FUEL_T_SENS: 68.1408
+  response: '7E8056204291110'

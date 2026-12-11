@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22051C
+test_cases:
+- expected_values:
+    DEFENDER_AIR_CHG_T: 21
+  response: 7E80462051C3D
+- expected_values:
+    DEFENDER_AIR_CHG_T: 44
+  response: 7E80462051C54

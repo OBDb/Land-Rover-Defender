@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E00
+test_cases:
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 0
+  response: 7E805621E000000
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 358
+  response: 7E805621E000DFC
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 477.4
+  response: 7E805621E0012A6

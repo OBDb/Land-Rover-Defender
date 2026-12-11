@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F408
+test_cases:
+- expected_values:
+    DEFENDER_SHRTFT2: -14.0625
+  response: 7E80462F4086E
+- expected_values:
+    DEFENDER_SHRTFT2: 10.15625
+  response: 7E80462F4088D
