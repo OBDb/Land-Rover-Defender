@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    DEFENDER_CAT_TEMP_B1: 480.4
+  response: 7E80562F43C1454
+- expected_values:
+    DEFENDER_CAT_TEMP_B1: 599.6
+  response: 7E80562F43C18FC
+- expected_values:
+    DEFENDER_CAT_TEMP_B1: 677.6
+  response: 7E80562F43C1C08
+- expected_values:
+    DEFENDER_CAT_TEMP_B1: 758.6
+  response: 7E80562F43C1F32

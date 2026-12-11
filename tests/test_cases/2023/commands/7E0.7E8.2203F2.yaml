@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2203F2
+test_cases:
+- expected_values:
+    DEFENDER_ENGINE_OIL_VOLUME_GAL: 1.37369
+  response: 7E8046203F234
+- expected_values:
+    DEFENDER_ENGINE_OIL_VOLUME_GAL: 1.63787
+  response: 7E8046203F23E
+- expected_values:
+    DEFENDER_ENGINE_OIL_VOLUME_GAL: 1.90204
+  response: 7E8046203F248
+- expected_values:
+    DEFENDER_ENGINE_OIL_VOLUME_GAL: 2.03412
+  response: 7E8046203F24D
+- expected_values:
+    DEFENDER_ENGINE_OIL_VOLUME_GAL: 2.06054
+  response: 7E8046203F24E
+- expected_values:
+    DEFENDER_ENGINE_OIL_VOLUME_GAL: 2.08696
+  response: 7E8046203F24F
+- expected_values:
+    DEFENDER_ENGINE_OIL_VOLUME_GAL: 2.13979
+  response: 7E8046203F251
+- expected_values:
+    DEFENDER_ENGINE_OIL_VOLUME_GAL: 2.16621
+  response: 7E8046203F252

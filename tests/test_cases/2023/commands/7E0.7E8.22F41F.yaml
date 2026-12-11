@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    DEFENDER_RUN_TIME: 20
+  response: 7E80562F41F0014
+- expected_values:
+    DEFENDER_RUN_TIME: 253
+  response: 7E80562F41F00FD
+- expected_values:
+    DEFENDER_RUN_TIME: 258
+  response: 7E80562F41F0102
+- expected_values:
+    DEFENDER_RUN_TIME: 3629
+  response: 7E80562F41F0E2D

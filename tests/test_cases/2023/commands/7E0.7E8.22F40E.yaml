@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F40E
+test_cases:
+- expected_values:
+    DEFENDER_SPARK_ADV: -22
+  response: 7E80462F40E54
+- expected_values:
+    DEFENDER_SPARK_ADV: 42.5
+  response: 7E80462F40ED5

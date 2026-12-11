@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220396
+test_cases:
+- expected_values:
+    DEFENDER_DIST_NEXT: 17667
+  response: '7E8056203964503'

@@ -1,0 +1,26 @@
+command_id: 7E1.7E9.22DD01
+test_cases:
+- expected_values:
+    DEFENDER_DD01_RAW: 91854
+  response: 7E90662DD010166CE
+- expected_values:
+    DEFENDER_DD01_RAW: 91861
+  response: 7E90662DD010166D5
+- expected_values:
+    DEFENDER_DD01_RAW: 91874
+  response: 7E90662DD010166E2
+- expected_values:
+    DEFENDER_DD01_RAW: 91885
+  response: 7E90662DD010166ED
+- expected_values:
+    DEFENDER_DD01_RAW: 91898
+  response: 7E90662DD010166FA
+- expected_values:
+    DEFENDER_DD01_RAW: 91902
+  response: 7E90662DD010166FE
+- expected_values:
+    DEFENDER_DD01_RAW: 91907
+  response: 7E90662DD01016703
+- expected_values:
+    DEFENDER_DD01_RAW: 91914
+  response: 7E90662DD0101670A

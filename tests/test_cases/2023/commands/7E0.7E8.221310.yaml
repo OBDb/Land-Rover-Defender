@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221310
+test_cases:
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 20.63
+  response: 7E80562131017AF
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 85.44
+  response: '7E8056213103100'
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 87.99
+  response: 7E80562131031FF
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 88.02
+  response: '7E8056213103202'
