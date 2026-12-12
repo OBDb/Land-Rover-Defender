@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220415
+test_cases:
+- expected_values:
+    DEFENDER_EOP: 81
+  response: '7E8056204150051'
+- expected_values:
+    DEFENDER_EOP: 255
+  response: 7E80562041500FF
+- expected_values:
+    DEFENDER_EOP: 257
+  response: '7E8056204150101'
