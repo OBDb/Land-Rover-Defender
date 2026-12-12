@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2203DD
+test_cases:
+- expected_values:
+    DEFENDER_BOOST_P_ACTUATOR: 46.71702
+  response: 7E8056203DD3BCC
+- expected_values:
+    DEFENDER_BOOST_P_ACTUATOR: 52.41779
+  response: 7E8056203DD4318
+- expected_values:
+    DEFENDER_BOOST_P_ACTUATOR: 74.37552
+  response: 7E8056203DD5F33
+- expected_values:
+    DEFENDER_BOOST_P_ACTUATOR: 76.8658
+  response: 7E8056203DD6263
+- expected_values:
+    DEFENDER_BOOST_P_ACTUATOR: 79.28588
+  response: 7E8056203DD657C
+- expected_values:
+    DEFENDER_BOOST_P_ACTUATOR: 81.91653
+  response: 7E8056203DD68DA
