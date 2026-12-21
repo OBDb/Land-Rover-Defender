@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22D9E0
+test_cases:
+- expected_values:
+    DEFENDER_ENG_TQ: 52
+  response: 7E90462D9E026

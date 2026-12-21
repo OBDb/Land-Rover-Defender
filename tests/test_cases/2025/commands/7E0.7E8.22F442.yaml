@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    DEFENDER_ECM_BAT_V: 12.32
+  response: 7E80562F4423020
