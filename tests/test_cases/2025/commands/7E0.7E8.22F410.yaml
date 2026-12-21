@@ -1,5 +1,29 @@
 command_id: 7E0.7E8.22F410
 test_cases:
 - expected_values:
+    DEFENDER_MAF: 4.05
+  response: 7E80562F4100195
+- expected_values:
+    DEFENDER_MAF: 5.41
+  response: 7E80562F410021D
+- expected_values:
+    DEFENDER_MAF: 5.66
+  response: 7E80562F4100236
+- expected_values:
+    DEFENDER_MAF: 7.88
+  response: 7E80562F4100314
+- expected_values:
+    DEFENDER_MAF: 8.05
+  response: 7E80562F4100325
+- expected_values:
+    DEFENDER_MAF: 10.91
+  response: 7E80562F4100443
+- expected_values:
     DEFENDER_MAF: 26.11
   response: 7E80562F4100A33
+- expected_values:
+    DEFENDER_MAF: 36.72
+  response: 7E80562F4100E58
+- expected_values:
+    DEFENDER_MAF: 41.47
+  response: 7E80562F4101033

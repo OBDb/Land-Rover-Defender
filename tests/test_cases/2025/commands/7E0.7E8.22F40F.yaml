@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     DEFENDER_IAT: 19
   response: 7E80462F40F3B
+- expected_values:
+    DEFENDER_IAT: 20
+  response: 7E80462F40F3C
+- expected_values:
+    DEFENDER_IAT: 22
+  response: 7E80462F40F3E
+- expected_values:
+    DEFENDER_IAT: 23
+  response: 7E80462F40F3F
+- expected_values:
+    DEFENDER_IAT: 26
+  response: 7E80462F40F42

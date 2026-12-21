@@ -6,3 +6,24 @@ test_cases:
 - expected_values:
     DEFENDER_CYL_HEAD_T: 34
   response: 7E80462051D4A
+- expected_values:
+    DEFENDER_CYL_HEAD_T: 37
+  response: 7E80462051D4D
+- expected_values:
+    DEFENDER_CYL_HEAD_T: 38
+  response: 7E80462051D4E
+- expected_values:
+    DEFENDER_CYL_HEAD_T: 42
+  response: 7E80462051D52
+- expected_values:
+    DEFENDER_CYL_HEAD_T: 43
+  response: 7E80462051D53
+- expected_values:
+    DEFENDER_CYL_HEAD_T: 47
+  response: 7E80462051D57
+- expected_values:
+    DEFENDER_CYL_HEAD_T: 59
+  response: 7E80462051D63
+- expected_values:
+    DEFENDER_CYL_HEAD_T: 66
+  response: 7E80462051D6A

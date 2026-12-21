@@ -6,3 +6,27 @@ test_cases:
 - expected_values:
     DEFENDER_EOT_ESTIMATED: 21.64
   response: '7E8056213101814'
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 24.45
+  response: 7E805621310192D
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 26.94
+  response: 7E8056213101A26
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 29.24
+  response: 7E8056213101B0C
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 31.84
+  response: 7E8056213101C10
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 34.35
+  response: 7E8056213101D0B
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 36.74
+  response: 7E8056213101DFA
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 40.65
+  response: 7E8056213101F81
+- expected_values:
+    DEFENDER_EOT_ESTIMATED: 45.24
+  response: 7E805621310214C

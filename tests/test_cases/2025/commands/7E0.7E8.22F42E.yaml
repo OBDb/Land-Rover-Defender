@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DEFENDER_EVAP_PURGE: 0
   response: 7E80462F42E00
+- expected_values:
+    DEFENDER_EVAP_PURGE: 1.96078
+  response: 7E80462F42E05

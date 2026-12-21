@@ -1,5 +1,29 @@
 command_id: 7E0.7E8.22F44C
 test_cases:
 - expected_values:
+    DEFENDER_THROTTLE_CMD: 3.13725
+  response: 7E80462F44C08
+- expected_values:
+    DEFENDER_THROTTLE_CMD: 5.4902
+  response: 7E80462F44C0E
+- expected_values:
+    DEFENDER_THROTTLE_CMD: 6.66667
+  response: 7E80462F44C11
+- expected_values:
+    DEFENDER_THROTTLE_CMD: 8.23529
+  response: 7E80462F44C15
+- expected_values:
     DEFENDER_THROTTLE_CMD: 14.5098
   response: 7E80462F44C25
+- expected_values:
+    DEFENDER_THROTTLE_CMD: 20
+  response: 7E80462F44C33
+- expected_values:
+    DEFENDER_THROTTLE_CMD: 24.70588
+  response: 7E80462F44C3F
+- expected_values:
+    DEFENDER_THROTTLE_CMD: 28.62745
+  response: 7E80462F44C49
+- expected_values:
+    DEFENDER_THROTTLE_CMD: 43.13725
+  response: 7E80462F44C6E

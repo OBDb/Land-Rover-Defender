@@ -1,11 +1,11 @@
 command_id: 7E4.7EC.22490F|f=2020-
 test_cases:
 - expected_values:
-    DEFENDER_HVB_V: 44.26
-  response: 7EC0562490F114A
+    DEFENDER_HVB_V: 44.11
+  response: 7EC0562490F113B
 - expected_values:
-    DEFENDER_HVB_V: 46.03
-  response: 7EC0562490F11FB
+    DEFENDER_HVB_V: 46.05
+  response: 7EC0562490F11FD
 - expected_values:
     DEFENDER_HVB_V: 46.13
   response: 7EC0562490F1205
