@@ -1,5 +1,29 @@
 command_id: 7E0.7E8.22F40C
 test_cases:
 - expected_values:
+    DEFENDER_RPM: 1096.5
+  response: 7E80562F40C1122
+- expected_values:
+    DEFENDER_RPM: 1099.5
+  response: 7E80562F40C112E
+- expected_values:
+    DEFENDER_RPM: 1235
+  response: 7E80562F40C134C
+- expected_values:
+    DEFENDER_RPM: 1256
+  response: 7E80562F40C13A0
+- expected_values:
+    DEFENDER_RPM: 1332.5
+  response: 7E80562F40C14D2
+- expected_values:
+    DEFENDER_RPM: 1420.5
+  response: 7E80562F40C1632
+- expected_values:
+    DEFENDER_RPM: 1456.5
+  response: 7E80562F40C16C2
+- expected_values:
     DEFENDER_RPM: 1549
   response: 7E80562F40C1834
+- expected_values:
+    DEFENDER_RPM: 1750
+  response: 7E80562F40C1B58

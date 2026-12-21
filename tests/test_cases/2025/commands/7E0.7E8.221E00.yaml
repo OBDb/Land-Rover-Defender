@@ -1,8 +1,32 @@
 command_id: 7E0.7E8.221E00
 test_cases:
 - expected_values:
+    DEFENDER_CALC_ENG_TQ: 28.7
+  response: 7E805621E00011F
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 32.4
+  response: 7E805621E000144
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 63
+  response: 7E805621E000276
+- expected_values:
     DEFENDER_CALC_ENG_TQ: 76.5
   response: 7E805621E0002FD
 - expected_values:
     DEFENDER_CALC_ENG_TQ: 83.2
   response: 7E805621E000340
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 122
+  response: 7E805621E0004C4
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 171.9
+  response: 7E805621E0006B7
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 232
+  response: 7E805621E000910
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 234
+  response: 7E805621E000924
+- expected_values:
+    DEFENDER_CALC_ENG_TQ: 311.1
+  response: 7E805621E000C27

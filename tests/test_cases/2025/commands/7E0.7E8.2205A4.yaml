@@ -6,3 +6,24 @@ test_cases:
 - expected_values:
     DEFENDER_OIL_PMP_SOLENOID_POS: 48.23529
   response: 7E8046205A47B
+- expected_values:
+    DEFENDER_OIL_PMP_SOLENOID_POS: 49.80392
+  response: 7E8046205A47F
+- expected_values:
+    DEFENDER_OIL_PMP_SOLENOID_POS: 50.58824
+  response: 7E8046205A481
+- expected_values:
+    DEFENDER_OIL_PMP_SOLENOID_POS: 50.98039
+  response: 7E8046205A482
+- expected_values:
+    DEFENDER_OIL_PMP_SOLENOID_POS: 51.76471
+  response: 7E8046205A484
+- expected_values:
+    DEFENDER_OIL_PMP_SOLENOID_POS: 52.94118
+  response: 7E8046205A487
+- expected_values:
+    DEFENDER_OIL_PMP_SOLENOID_POS: 54.11765
+  response: 7E8046205A48A
+- expected_values:
+    DEFENDER_OIL_PMP_SOLENOID_POS: 54.5098
+  response: 7E8046205A48B

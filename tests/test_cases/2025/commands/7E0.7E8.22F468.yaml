@@ -1,6 +1,18 @@
 command_id: 7E0.7E8.22F468
 test_cases:
 - expected_values:
+    DEFENDER_IAT_1: 19
+    DEFENDER_IAT_2: 25
+  response: |-
+    7E8100A62F468073B41
+    7E8213EFFFFFF000000
+- expected_values:
+    DEFENDER_IAT_1: 19
+    DEFENDER_IAT_2: 27
+  response: |-
+    7E8100A62F468073B43
+    7E8213EFFFFFF000000
+- expected_values:
     DEFENDER_IAT_1: 20
     DEFENDER_IAT_2: 18
   response: |-

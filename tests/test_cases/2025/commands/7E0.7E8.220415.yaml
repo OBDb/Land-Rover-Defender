@@ -1,6 +1,30 @@
 command_id: 7E0.7E8.220415
 test_cases:
 - expected_values:
+    DEFENDER_EOP: 283
+  response: 7E805620415011B
+- expected_values:
+    DEFENDER_EOP: 299
+  response: 7E805620415012B
+- expected_values:
+    DEFENDER_EOP: 302
+  response: 7E805620415012E
+- expected_values:
+    DEFENDER_EOP: 303
+  response: 7E805620415012F
+- expected_values:
+    DEFENDER_EOP: 304
+  response: '7E8056204150130'
+- expected_values:
+    DEFENDER_EOP: 305
+  response: '7E8056204150131'
+- expected_values:
+    DEFENDER_EOP: 309
+  response: '7E8056204150135'
+- expected_values:
+    DEFENDER_EOP: 336
+  response: '7E8056204150150'
+- expected_values:
     DEFENDER_EOP: 347
   response: 7E805620415015B
 - expected_values:

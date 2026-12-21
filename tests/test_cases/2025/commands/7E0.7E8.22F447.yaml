@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.22F447
 test_cases:
 - expected_values:
+    DEFENDER_THROTTLE_B: 14.90196
+  response: 7E80462F44726
+- expected_values:
+    DEFENDER_THROTTLE_B: 21.56863
+  response: 7E80462F44737
+- expected_values:
     DEFENDER_THROTTLE_B: 21.96078
   response: 7E80462F44738

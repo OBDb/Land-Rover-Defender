@@ -1,8 +1,29 @@
 command_id: 7E0.7E8.220317
 test_cases:
 - expected_values:
+    DEFENDER_EXH_CAM_POS_ACTUATOR_B_1: 0.00305
+  response: 7E80562031707AE
+- expected_values:
+    DEFENDER_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: 7E80562031738C9
+- expected_values:
+    DEFENDER_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: 7E80562031738E6
+- expected_values:
+    DEFENDER_EXH_CAM_POS_ACTUATOR_B_1: 0.00305
+  response: 7E80562031739BD
+- expected_values:
+    DEFENDER_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: 7E8056203173AA6
+- expected_values:
+    DEFENDER_EXH_CAM_POS_ACTUATOR_B_1: 0.00305
+  response: 7E8056203173BE2
+- expected_values:
     DEFENDER_EXH_CAM_POS_ACTUATOR_B_1: 0
   response: 7E8056203173C6A
+- expected_values:
+    DEFENDER_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: 7E8056203173CD0
 - expected_values:
     DEFENDER_EXH_CAM_POS_ACTUATOR_B_1: 0.00305
   response: '7E8056203174188'

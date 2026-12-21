@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     DEFENDER_FUEL_T_SENS: 18.72
   response: 7E80562042904B0
+- expected_values:
+    DEFENDER_FUEL_T_SENS: 20.2176
+  response: '7E8056204290510'
+- expected_values:
+    DEFENDER_FUEL_T_SENS: 21.7152
+  response: '7E8056204290570'
+- expected_values:
+    DEFENDER_FUEL_T_SENS: 22.464
+  response: 7E80562042905A0
