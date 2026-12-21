@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22051D
+test_cases:
+- expected_values:
+    DEFENDER_CYL_HEAD_T: 28
+  response: 7E80462051D44
+- expected_values:
+    DEFENDER_CYL_HEAD_T: 34
+  response: 7E80462051D4A

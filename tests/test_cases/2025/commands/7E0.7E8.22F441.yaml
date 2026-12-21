@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F441
+test_cases:
+- expected_values:
+    DEFENDER_MONITOR_THIS_CYCLE: 2618869
+  response: 7E80762F4410027F5F5

@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22DD01
+test_cases:
+- expected_values:
+    DEFENDER_DD01_RAW: 17179
+  response: 7E90662DD0100431B

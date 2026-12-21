@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220434
+test_cases:
+- expected_values:
+    DEFENDER_DIST_SINCE_DPF_REGEN: 185
+  response: 7E807620434000000B9
+- expected_values:
+    DEFENDER_DIST_SINCE_DPF_REGEN: 192
+  response: 7E807620434000000C0

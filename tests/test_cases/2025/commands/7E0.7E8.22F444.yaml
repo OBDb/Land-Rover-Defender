@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F444
+test_cases:
+- expected_values:
+    DEFENDER_EQ_RATIO: 0.9895
+  response: 7E80562F4447EA8

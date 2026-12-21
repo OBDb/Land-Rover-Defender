@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2205F6
+test_cases:
+- expected_values:
+    DEFENDER_VARIABLE_VLV_CTRL_T: 22
+  response: 7E8046205F63E
+- expected_values:
+    DEFENDER_VARIABLE_VLV_CTRL_T: 23
+  response: 7E8046205F63F

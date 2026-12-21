@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F467
+test_cases:
+- expected_values:
+    DEFENDER_CAC_COOLANT_TEMP: 17
+  response: 7E80662F467034239
