@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22F415
 test_cases:
 - expected_values:
+    DEFENDER_O2_S2_VOLTAGE: 0.72
+  response: 7E80562F41590FF
+- expected_values:
+    DEFENDER_O2_S2_VOLTAGE: 0.73
+  response: 7E80562F41592FF
+- expected_values:
     DEFENDER_O2_S2_VOLTAGE: 0.745
   response: 7E80562F41595FF
 - expected_values:

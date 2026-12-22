@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     DEFENDER_RUN_TIME: 262
   response: 7E80562F41F0106
+- expected_values:
+    DEFENDER_RUN_TIME: 1536
+  response: 7E80562F41F0600
+- expected_values:
+    DEFENDER_RUN_TIME: 1649
+  response: 7E80562F41F0671
+- expected_values:
+    DEFENDER_RUN_TIME: 1769
+  response: 7E80562F41F06E9

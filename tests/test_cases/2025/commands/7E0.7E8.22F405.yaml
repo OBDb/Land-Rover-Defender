@@ -4,26 +4,5 @@ test_cases:
     DEFENDER_COOLANT_TEMP: 24
   response: 7E80462F40540
 - expected_values:
-    DEFENDER_COOLANT_TEMP: 35
-  response: 7E80462F4054B
-- expected_values:
-    DEFENDER_COOLANT_TEMP: 37
-  response: 7E80462F4054D
-- expected_values:
-    DEFENDER_COOLANT_TEMP: 39
-  response: 7E80462F4054F
-- expected_values:
-    DEFENDER_COOLANT_TEMP: 40
-  response: 7E80462F40550
-- expected_values:
-    DEFENDER_COOLANT_TEMP: 44
-  response: 7E80462F40554
-- expected_values:
-    DEFENDER_COOLANT_TEMP: 47
-  response: 7E80462F40557
-- expected_values:
-    DEFENDER_COOLANT_TEMP: 54
-  response: 7E80462F4055E
-- expected_values:
-    DEFENDER_COOLANT_TEMP: 59
-  response: 7E80462F40563
+    DEFENDER_COOLANT_TEMP: 105
+  response: 7E80462F40591

@@ -10,8 +10,23 @@ test_cases:
     DEFENDER_FUEL_RAIL_GAUGE_P: 13700
   response: 7E80562F423055A
 - expected_values:
+    DEFENDER_FUEL_RAIL_GAUGE_P: 18580
+  response: 7E80562F4230742
+- expected_values:
+    DEFENDER_FUEL_RAIL_GAUGE_P: 19200
+  response: 7E80562F4230780
+- expected_values:
     DEFENDER_FUEL_RAIL_GAUGE_P: 19280
   response: 7E80562F4230788
 - expected_values:
+    DEFENDER_FUEL_RAIL_GAUGE_P: 20080
+  response: 7E80562F42307D8
+- expected_values:
+    DEFENDER_FUEL_RAIL_GAUGE_P: 20770
+  response: 7E80562F423081D
+- expected_values:
     DEFENDER_FUEL_RAIL_GAUGE_P: 22800
   response: 7E80562F42308E8
+- expected_values:
+    DEFENDER_FUEL_RAIL_GAUGE_P: 24650
+  response: 7E80562F42309A1

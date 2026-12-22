@@ -4,26 +4,5 @@ test_cases:
     DEFENDER_VARIABLE_VLV_CTRL_T: 22
   response: 7E8046205F63E
 - expected_values:
-    DEFENDER_VARIABLE_VLV_CTRL_T: 23
-  response: 7E8046205F63F
-- expected_values:
-    DEFENDER_VARIABLE_VLV_CTRL_T: 24
-  response: 7E8046205F640
-- expected_values:
-    DEFENDER_VARIABLE_VLV_CTRL_T: 25
-  response: 7E8046205F641
-- expected_values:
-    DEFENDER_VARIABLE_VLV_CTRL_T: 29
-  response: 7E8046205F645
-- expected_values:
-    DEFENDER_VARIABLE_VLV_CTRL_T: 33
-  response: 7E8046205F649
-- expected_values:
-    DEFENDER_VARIABLE_VLV_CTRL_T: 36
-  response: 7E8046205F64C
-- expected_values:
-    DEFENDER_VARIABLE_VLV_CTRL_T: 41
-  response: 7E8046205F651
-- expected_values:
-    DEFENDER_VARIABLE_VLV_CTRL_T: 44
-  response: 7E8046205F654
+    DEFENDER_VARIABLE_VLV_CTRL_T: 106
+  response: 7E8046205F692

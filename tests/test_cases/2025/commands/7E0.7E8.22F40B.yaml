@@ -4,26 +4,5 @@ test_cases:
     DEFENDER_MAP: 34
   response: 7E80462F40B22
 - expected_values:
-    DEFENDER_MAP: 38
-  response: 7E80462F40B26
-- expected_values:
-    DEFENDER_MAP: 41
-  response: 7E80462F40B29
-- expected_values:
-    DEFENDER_MAP: 47
-  response: 7E80462F40B2F
-- expected_values:
-    DEFENDER_MAP: 48
-  response: 7E80462F40B30
-- expected_values:
-    DEFENDER_MAP: 55
-  response: 7E80462F40B37
-- expected_values:
-    DEFENDER_MAP: 70
-  response: 7E80462F40B46
-- expected_values:
-    DEFENDER_MAP: 85
-  response: 7E80462F40B55
-- expected_values:
-    DEFENDER_MAP: 127
-  response: 7E80462F40B7F
+    DEFENDER_MAP: 158
+  response: 7E80462F40B9E

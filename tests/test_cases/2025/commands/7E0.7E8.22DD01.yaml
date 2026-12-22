@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DEFENDER_ODO_ECM: 17179
   response: 7E80662DD0100431B
+- expected_values:
+    DEFENDER_ODO_ECM: 17220
+  response: 7E80662DD01004344

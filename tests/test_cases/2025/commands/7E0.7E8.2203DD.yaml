@@ -4,14 +4,5 @@ test_cases:
     DEFENDER_BOOST_P_ACTUATOR: 0
   response: 7E8056203DD0000
 - expected_values:
-    DEFENDER_BOOST_P_ACTUATOR: 21.76242
-  response: 7E8056203DD1BDB
-- expected_values:
-    DEFENDER_BOOST_P_ACTUATOR: 29.59945
-  response: 7E8056203DD25E3
-- expected_values:
-    DEFENDER_BOOST_P_ACTUATOR: 60.05646
-  response: 7E8056203DD4CDF
-- expected_values:
     DEFENDER_BOOST_P_ACTUATOR: 99.99847
   response: 7E8056203DD7FFF

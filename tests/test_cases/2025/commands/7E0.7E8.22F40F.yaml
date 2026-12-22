@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     DEFENDER_IAT: 26
   response: 7E80462F40F42
+- expected_values:
+    DEFENDER_IAT: 33
+  response: 7E80462F40F49
+- expected_values:
+    DEFENDER_IAT: 34
+  response: 7E80462F40F4A

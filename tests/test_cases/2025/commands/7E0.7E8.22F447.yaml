@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     DEFENDER_THROTTLE_B: 21.96078
   response: 7E80462F44738
+- expected_values:
+    DEFENDER_THROTTLE_B: 30.19608
+  response: 7E80462F4474D
+- expected_values:
+    DEFENDER_THROTTLE_B: 31.37255
+  response: 7E80462F44750
+- expected_values:
+    DEFENDER_THROTTLE_B: 49.41176
+  response: 7E80462F4477E

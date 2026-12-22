@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_ATF_T: 16
   response: 7E904621E6938
 - expected_values:
-    DEFENDER_ATF_T: 69
-  response: 7E904621E696D
+    DEFENDER_ATF_T: 99
+  response: 7E904621E698B

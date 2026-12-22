@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DEFENDER_ENG_TQ: 52
   response: 7E90462D9E026
+- expected_values:
+    DEFENDER_ENG_TQ: 308
+  response: 7E90462D9E066

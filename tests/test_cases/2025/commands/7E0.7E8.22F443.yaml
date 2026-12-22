@@ -4,23 +4,8 @@ test_cases:
     DEFENDER_LOAD_ABS: 15.29412
   response: 7E80562F4430027
 - expected_values:
-    DEFENDER_LOAD_ABS: 15.68627
-  response: 7E80562F4430028
-- expected_values:
-    DEFENDER_LOAD_ABS: 20
-  response: 7E80562F4430033
-- expected_values:
-    DEFENDER_LOAD_ABS: 21.17647
-  response: 7E80562F4430036
-- expected_values:
-    DEFENDER_LOAD_ABS: 56.47059
-  response: 7E80562F4430090
-- expected_values:
-    DEFENDER_LOAD_ABS: 64.70588
-  response: 7E80562F44300A5
-- expected_values:
-    DEFENDER_LOAD_ABS: 67.84314
-  response: 7E80562F44300AD
+    DEFENDER_LOAD_ABS: 92.94118
+  response: 7E80562F44300ED
 - expected_values:
     DEFENDER_LOAD_ABS: 117.2549
   response: 7E80562F443012B
