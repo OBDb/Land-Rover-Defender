@@ -15,3 +15,18 @@ test_cases:
 - expected_values:
     DEFENDER_CAT_TEMP_B1: 673.9
   response: 7E80562F43C1BE3
+- expected_values:
+    DEFENDER_CAT_TEMP_B1: 815
+  response: 7E80562F43C2166
+- expected_values:
+    DEFENDER_CAT_TEMP_B1: 823.3
+  response: 7E80562F43C21B9
+- expected_values:
+    DEFENDER_CAT_TEMP_B1: 825.2
+  response: 7E80562F43C21CC
+- expected_values:
+    DEFENDER_CAT_TEMP_B1: 832.2
+  response: 7E80562F43C2212
+- expected_values:
+    DEFENDER_CAT_TEMP_B1: 850.4
+  response: 7E80562F43C22C8

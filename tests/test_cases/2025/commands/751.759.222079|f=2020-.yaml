@@ -16,6 +16,12 @@ test_cases:
     DEFENDER_TP_RL: 2.99314
   response: 7590562207900DA
 - expected_values:
+    DEFENDER_TP_RL: 3.04806
+  response: 7590562207900DE
+- expected_values:
+    DEFENDER_TP_RL: 3.07552
+  response: '7590562207900E0'
+- expected_values:
     DEFENDER_TP_RL: 3.1579
   response: '7590562207900E6'
 - expected_values:

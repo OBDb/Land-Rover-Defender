@@ -15,3 +15,15 @@ test_cases:
 - expected_values:
     DEFENDER_CAC_COOLANT_TEMP: 18
   response: 7E80662F467035C3A
+- expected_values:
+    DEFENDER_CAC_COOLANT_TEMP: 18
+  response: 7E80662F467038F3A
+- expected_values:
+    DEFENDER_CAC_COOLANT_TEMP: 20
+  response: 7E80662F467038F3C
+- expected_values:
+    DEFENDER_CAC_COOLANT_TEMP: 21
+  response: 7E80662F46703903D
+- expected_values:
+    DEFENDER_CAC_COOLANT_TEMP: 20
+  response: 7E80662F46703913C

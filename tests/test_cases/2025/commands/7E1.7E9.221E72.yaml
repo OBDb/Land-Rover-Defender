@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DEFENDER_TURBINE_SPD: 1536
   response: 7E904621E7230
+- expected_values:
+    DEFENDER_TURBINE_SPD: 1792
+  response: 7E904621E7238

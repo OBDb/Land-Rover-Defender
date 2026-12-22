@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22F468
 test_cases:
 - expected_values:
+    DEFENDER_IAT_1: 18
+    DEFENDER_IAT_2: 39
+  response: |-
+    7E8100A62F468073A4F
+    7E82148FFFFFF000000
+- expected_values:
     DEFENDER_IAT_1: 19
     DEFENDER_IAT_2: 25
   response: |-
@@ -12,6 +18,18 @@ test_cases:
   response: |-
     7E8100A62F468073B43
     7E8213EFFFFFF000000
+- expected_values:
+    DEFENDER_IAT_1: 19
+    DEFENDER_IAT_2: 37
+  response: |-
+    7E8100A62F468073B4D
+    7E82149FFFFFF000000
+- expected_values:
+    DEFENDER_IAT_1: 19
+    DEFENDER_IAT_2: 38
+  response: |-
+    7E8100A62F468073B4E
+    7E8214AFFFFFF000000
 - expected_values:
     DEFENDER_IAT_1: 20
     DEFENDER_IAT_2: 18

@@ -4,17 +4,5 @@ test_cases:
     DEFENDER_PEDAL_D: 15.68627
   response: 7E80462F44928
 - expected_values:
-    DEFENDER_PEDAL_D: 23.13725
-  response: 7E80462F4493B
-- expected_values:
-    DEFENDER_PEDAL_D: 24.31373
-  response: 7E80462F4493E
-- expected_values:
-    DEFENDER_PEDAL_D: 32.54902
-  response: 7E80462F44953
-- expected_values:
-    DEFENDER_PEDAL_D: 33.33333
-  response: 7E80462F44955
-- expected_values:
-    DEFENDER_PEDAL_D: 36.86275
-  response: 7E80462F4495E
+    DEFENDER_PEDAL_D: 39.21569
+  response: 7E80462F44964

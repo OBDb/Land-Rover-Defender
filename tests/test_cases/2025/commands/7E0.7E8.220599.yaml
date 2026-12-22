@@ -5,6 +5,9 @@ test_cases:
   response: '7E80762059900010000'
 - expected_values:
     DEFENDER_TURBOCHARGER_T_TOO: 0
+  response: '7E80762059900010080'
+- expected_values:
+    DEFENDER_TURBOCHARGER_T_TOO: 0
   response: '7E80762059900110000'
 - expected_values:
     DEFENDER_TURBOCHARGER_T_TOO: 0

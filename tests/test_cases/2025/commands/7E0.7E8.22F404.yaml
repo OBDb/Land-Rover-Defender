@@ -1,32 +1,8 @@
 command_id: 7E0.7E8.22F404
 test_cases:
 - expected_values:
-    DEFENDER_LOAD_CALC: 7.05882
-  response: 7E80462F40412
+    DEFENDER_LOAD_CALC: 6.27451
+  response: 7E80462F40410
 - expected_values:
-    DEFENDER_LOAD_CALC: 8.23529
-  response: 7E80462F40415
-- expected_values:
-    DEFENDER_LOAD_CALC: 17.2549
-  response: 7E80462F4042C
-- expected_values:
-    DEFENDER_LOAD_CALC: 19.60784
-  response: 7E80462F40432
-- expected_values:
-    DEFENDER_LOAD_CALC: 22.35294
-  response: 7E80462F40439
-- expected_values:
-    DEFENDER_LOAD_CALC: 27.45098
-  response: 7E80462F40446
-- expected_values:
-    DEFENDER_LOAD_CALC: 29.80392
-  response: 7E80462F4044C
-- expected_values:
-    DEFENDER_LOAD_CALC: 38.03922
-  response: 7E80462F40461
-- expected_values:
-    DEFENDER_LOAD_CALC: 43.13725
-  response: 7E80462F4046E
-- expected_values:
-    DEFENDER_LOAD_CALC: 49.80392
-  response: 7E80462F4047F
+    DEFENDER_LOAD_CALC: 62.7451
+  response: 7E80462F404A0

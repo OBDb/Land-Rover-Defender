@@ -1,20 +1,8 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
-    DEFENDER_FUEL_LEVEL: 26.66667
-  response: 7E80462F42F44
-- expected_values:
-    DEFENDER_FUEL_LEVEL: 27.45098
-  response: 7E80462F42F46
-- expected_values:
-    DEFENDER_FUEL_LEVEL: 27.84314
-  response: 7E80462F42F47
-- expected_values:
-    DEFENDER_FUEL_LEVEL: 29.41176
-  response: 7E80462F42F4B
-- expected_values:
-    DEFENDER_FUEL_LEVEL: 29.80392
-  response: 7E80462F42F4C
+    DEFENDER_FUEL_LEVEL: 22.7451
+  response: 7E80462F42F3A
 - expected_values:
     DEFENDER_FUEL_LEVEL: 30.58824
   response: 7E80462F42F4E
