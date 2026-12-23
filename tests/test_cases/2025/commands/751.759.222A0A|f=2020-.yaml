@@ -1,8 +1,8 @@
 command_id: 751.759.222A0A|f=2020-
 test_cases:
 - expected_values:
-    DEFENDER_TT_FL: 14
-  response: 75904622A0A40
+    DEFENDER_TT_FL: -50
+  response: 75904622A0A00
 - expected_values:
     DEFENDER_TT_FL: 33
   response: 75904622A0A53
