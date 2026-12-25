@@ -7,8 +7,8 @@ test_cases:
     DEFENDER_HVB_V: 46.05
   response: 7EC0562490F11FD
 - expected_values:
-    DEFENDER_HVB_V: 46.13
-  response: 7EC0562490F1205
+    DEFENDER_HVB_V: 46.12
+  response: 7EC0562490F1204
 - expected_values:
     DEFENDER_HVB_V: 49.98
   response: 7EC0562490F1386

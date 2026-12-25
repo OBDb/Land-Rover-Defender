@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_TP_FL: 0
   response: '759056220760000'
 - expected_values:
-    DEFENDER_TP_FL: 2.96568
-  response: 7590562207600D8
+    DEFENDER_TP_FL: 3.10298
+  response: '7590562207600E2'
