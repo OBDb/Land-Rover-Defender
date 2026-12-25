@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     DEFENDER_TP_RR: 3.2952
   response: 7590562207800F0
+- expected_values:
+    DEFENDER_TP_RR: 3.5698
+  response: '759056220780104'
