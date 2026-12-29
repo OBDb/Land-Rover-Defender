@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.22D9E0
+test_cases:
+- expected_values:
+    DEFENDER_ENG_TQ: -8
+  response: 7E90462D9E017
+- expected_values:
+    DEFENDER_ENG_TQ: 0
+  response: 7E90462D9E019
+- expected_values:
+    DEFENDER_ENG_TQ: 4
+  response: 7E90462D9E01A
+- expected_values:
+    DEFENDER_ENG_TQ: 12
+  response: 7E90462D9E01C
+- expected_values:
+    DEFENDER_ENG_TQ: 164
+  response: 7E90462D9E042

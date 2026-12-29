@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203F5
+test_cases:
+- expected_values:
+    DEFENDER_EXH_GAS_T_SENS_2: 195
+  response: 7E8046203F527
+- expected_values:
+    DEFENDER_EXH_GAS_T_SENS_2: 330
+  response: 7E8046203F542

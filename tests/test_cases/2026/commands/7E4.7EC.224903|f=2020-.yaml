@@ -1,0 +1,17 @@
+command_id: 7E4.7EC.224903|f=2020-
+test_cases:
+- expected_values:
+    DEFENDER_HVB_CELL_V_MAX: 3257
+  response: 7EC056249030CB9
+- expected_values:
+    DEFENDER_HVB_CELL_V_MAX: 3258
+  response: 7EC056249030CBA
+- expected_values:
+    DEFENDER_HVB_CELL_V_MAX: 3278
+  response: 7EC056249030CCE
+- expected_values:
+    DEFENDER_HVB_CELL_V_MAX: 3285
+  response: 7EC056249030CD5
+- expected_values:
+    DEFENDER_HVB_CELL_V_MAX: 3289
+  response: 7EC056249030CD9

@@ -1,0 +1,62 @@
+command_id: 7E0.7E8.22F470
+test_cases:
+- expected_values:
+    DEFENDER_BOOST_A: 88.625
+  response: |-
+    7E8100D62F4703F0CE6
+    7E8210B140CD00CEC02
+- expected_values:
+    DEFENDER_BOOST_A: 89.03125
+  response: |-
+    7E8100D62F4703F0CE6
+    7E8210B210CD00CEB02
+- expected_values:
+    DEFENDER_BOOST_A: 87.96875
+  response: |-
+    7E8100D62F4703F0CE9
+    7E8210AFF0CD00CEB02
+- expected_values:
+    DEFENDER_BOOST_A: 95.0625
+  response: |-
+    7E8100D62F4703F0D03
+    7E8210BE20CD60CFA02
+- expected_values:
+    DEFENDER_BOOST_A: 107.25
+  response: |-
+    7E8100D62F4703F0D19
+    7E8210D680CCC0CFA02
+- expected_values:
+    DEFENDER_BOOST_A: 105.90625
+  response: |-
+    7E8100D62F4703F0D76
+    7E8210D3D0CD60D4E02
+- expected_values:
+    DEFENDER_BOOST_A: 119.75
+  response: |-
+    7E8100D62F4703F0EC0
+    7E8210EF80CD60D2102
+- expected_values:
+    DEFENDER_BOOST_A: 132.28125
+  response: |-
+    7E8100D62F4703F1033
+    7E82110890CF60D6702
+- expected_values:
+    DEFENDER_BOOST_A: 145.28125
+  response: |-
+    7E8100D62F4703F11F0
+    7E82112290D0C0CFB02
+- expected_values:
+    DEFENDER_BOOST_A: 146.375
+  response: |-
+    7E8100D62F4703F1216
+    7E821124C0D790D3A02
+- expected_values:
+    DEFENDER_BOOST_A: 149.09375
+  response: |-
+    7E8100D62F4703F1276
+    7E82112A30D300DCD02
+- expected_values:
+    DEFENDER_BOOST_A: 172.78125
+  response: |-
+    7E8100D62F4703F1573
+    7E82115990D790DC402

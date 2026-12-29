@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F443
+test_cases:
+- expected_values:
+    DEFENDER_LOAD_ABS: 0
+  response: 7E80562F4430000
+- expected_values:
+    DEFENDER_LOAD_ABS: 94.90196
+  response: 7E80562F44300F2
+- expected_values:
+    DEFENDER_LOAD_ABS: 104.31373
+  response: 7E80562F443010A

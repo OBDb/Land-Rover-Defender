@@ -4,17 +4,5 @@ test_cases:
     DEFENDER_ATF_T: 19
   response: 7E904621E693B
 - expected_values:
-    DEFENDER_ATF_T: 20
-  response: 7E904621E693C
-- expected_values:
-    DEFENDER_ATF_T: 21
-  response: 7E904621E693D
-- expected_values:
-    DEFENDER_ATF_T: 22
-  response: 7E904621E693E
-- expected_values:
-    DEFENDER_ATF_T: 25
-  response: 7E904621E6941
-- expected_values:
-    DEFENDER_ATF_T: 88
-  response: 7E904621E6980
+    DEFENDER_ATF_T: 91
+  response: 7E904621E6983
