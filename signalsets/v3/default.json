@@ -136,7 +136,8 @@
   ]},
 { "hdr": "7E0", "dbg": true, "cmd": {"22": "0635"}, "freq": 1, "filter": { "from": 2020 },
   "signals": [
-    {"id": "DEFENDER_DPF_SOOT", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "unknown" }, "name": "Diesel particulate filter soot"}
+    {"id": "DEFENDER_DPF_SOOT", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "unknown" }, "name": "Diesel particulate filter soot"},
+    {"id": "DEFENDER_DPF_SOOT_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Diesel particulate filter raw value", "description": "On a 2026 Defender D200, DID 0635 returned two payload bytes; the first byte was zero and the second changed. Physical meaning, units and scale of the full value remain unverified."}
   ]},
 { "hdr": "7E0", "dbg": true, "cmd": {"22": "1172"}, "freq": 1, "filter": { "to": 2016 },
   "signals": [
