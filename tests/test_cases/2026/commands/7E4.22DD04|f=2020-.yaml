@@ -1,0 +1,11 @@
+command_id: 7E4.22DD04|f=2020-
+test_cases:
+- expected_values:
+    DEFENDER_CABIN_T: 16
+  response: 7E90462DD0438
+- expected_values:
+    DEFENDER_CABIN_T: 24
+  response: 7E90462DD0440
+- expected_values:
+    DEFENDER_CABIN_T: 26
+  response: 7E90462DD0442

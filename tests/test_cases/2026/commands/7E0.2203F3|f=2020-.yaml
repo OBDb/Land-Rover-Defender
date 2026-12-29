@@ -4,23 +4,5 @@ test_cases:
     DEFENDER_SUMP_OIL_T: 21
   response: 7E8046203F33D
 - expected_values:
-    DEFENDER_SUMP_OIL_T: 26
-  response: 7E8046203F342
-- expected_values:
-    DEFENDER_SUMP_OIL_T: 29
-  response: 7E8046203F345
-- expected_values:
-    DEFENDER_SUMP_OIL_T: 33
-  response: 7E8046203F349
-- expected_values:
-    DEFENDER_SUMP_OIL_T: 38
-  response: 7E8046203F34E
-- expected_values:
-    DEFENDER_SUMP_OIL_T: 41
-  response: 7E8046203F351
-- expected_values:
-    DEFENDER_SUMP_OIL_T: 48
-  response: 7E8046203F358
-- expected_values:
     DEFENDER_SUMP_OIL_T: 96
   response: 7E8046203F388

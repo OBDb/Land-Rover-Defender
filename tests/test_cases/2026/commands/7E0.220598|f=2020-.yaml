@@ -1,0 +1,5 @@
+command_id: 7E0.220598|f=2020-
+test_cases:
+- expected_values:
+    DEFENDER_DPF_CALC_MAX_SOOT: 88
+  response: '7E8056205980058'

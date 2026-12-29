@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2205A4
+test_cases:
+- expected_values:
+    DEFENDER_OIL_PMP_SOLENOID_POS: 25.88235
+  response: 7E8046205A442
+- expected_values:
+    DEFENDER_OIL_PMP_SOLENOID_POS: 74.5098
+  response: 7E8046205A4BE

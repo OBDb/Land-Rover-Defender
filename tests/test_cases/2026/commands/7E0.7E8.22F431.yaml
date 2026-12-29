@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    DEFENDER_DIST_SINCE_CLR: 101
+  response: 7E80562F4310065
+- expected_values:
+    DEFENDER_DIST_SINCE_CLR: 105
+  response: 7E80562F4310069
+- expected_values:
+    DEFENDER_DIST_SINCE_CLR: 113
+  response: 7E80562F4310071
+- expected_values:
+    DEFENDER_DIST_SINCE_CLR: 116
+  response: 7E80562F4310074
+- expected_values:
+    DEFENDER_DIST_SINCE_CLR: 119
+  response: 7E80562F4310077
+- expected_values:
+    DEFENDER_DIST_SINCE_CLR: 121
+  response: 7E80562F4310079
+- expected_values:
+    DEFENDER_DIST_SINCE_CLR: 123
+  response: 7E80562F431007B

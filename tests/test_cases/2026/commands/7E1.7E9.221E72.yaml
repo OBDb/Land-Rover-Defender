@@ -1,0 +1,14 @@
+command_id: 7E1.7E9.221E72
+test_cases:
+- expected_values:
+    DEFENDER_TURBINE_SPD: 0
+  response: 7E904621E7200
+- expected_values:
+    DEFENDER_TURBINE_SPD: 640
+  response: 7E904621E7214
+- expected_values:
+    DEFENDER_TURBINE_SPD: 1024
+  response: 7E904621E7220
+- expected_values:
+    DEFENDER_TURBINE_SPD: 1216
+  response: 7E904621E7226

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F40F
+test_cases:
+- expected_values:
+    DEFENDER_IAT: 5
+  response: 7E80462F40F2D
+- expected_values:
+    DEFENDER_IAT: 16
+  response: 7E80462F40F38

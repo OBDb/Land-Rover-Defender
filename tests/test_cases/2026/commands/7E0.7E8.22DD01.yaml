@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22DD01
+test_cases:
+- expected_values:
+    DEFENDER_ODO_ECM: 17612
+  response: 7E80662DD010044CC
+- expected_values:
+    DEFENDER_ODO_ECM: 17624
+  response: 7E80662DD010044D8
+- expected_values:
+    DEFENDER_ODO_ECM: 17630
+  response: 7E80662DD010044DE
+- expected_values:
+    DEFENDER_ODO_ECM: 17634
+  response: 7E80662DD010044E2
