@@ -13,6 +13,9 @@ test_cases:
     DEFENDER_TRANS_OUTPUT_SHFT: 576
   response: 7E904621E6812
 - expected_values:
+    DEFENDER_TRANS_OUTPUT_SHFT: 736
+  response: 7E904621E6817
+- expected_values:
     DEFENDER_TRANS_OUTPUT_SHFT: 800
   response: 7E904621E6819
 - expected_values:
