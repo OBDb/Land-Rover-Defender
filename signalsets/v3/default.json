@@ -529,7 +529,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F467"}, "freq": 60, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_CAC_COOLANT_TEMP", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Charge cooler coolant temp", "description": "The AJ126 runs a separate low-temperature circuit for the supercharger intercooler. Over 135 paired samples this sat 11.7 C above ambient and 24 C below charge air temperature, which is where that circuit belongs. Sensor 1 of the same PID was dropped: it matched the engine coolant PID to 0.0 C. Layout and readings from the Rover Range Rover Velar."}
+    {"id": "DEFENDER_CAC_COOLANT_TEMP", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature, sensor 2", "description": "SAE J1979 PID 67 reports engine coolant temperatures. On the 2026 Defender D200, the second sensor byte agrees with F405 (engine coolant temperature), while the first agrees with 0489 (radiator outlet coolant temperature). Sensor assignment can vary by powertrain. The legacy signal ID and decoder are retained for compatibility."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F468"}, "freq": 120, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
