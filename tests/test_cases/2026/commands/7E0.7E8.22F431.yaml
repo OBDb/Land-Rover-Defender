@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_DIST_SINCE_CLR: 101
   response: 7E80562F4310065
 - expected_values:
-    DEFENDER_DIST_SINCE_CLR: 174
-  response: 7E80562F43100AE
+    DEFENDER_DIST_SINCE_CLR: 175
+  response: 7E80562F43100AF
