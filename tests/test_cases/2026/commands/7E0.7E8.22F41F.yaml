@@ -4,8 +4,8 @@ test_cases:
     DEFENDER_RUN_TIME: 0
   response: 7E80562F41F0000
 - expected_values:
-    DEFENDER_RUN_TIME: 508
-  response: 7E80562F41F01FC
+    DEFENDER_RUN_TIME: 511
+  response: 7E80562F41F01FF
 - expected_values:
-    DEFENDER_RUN_TIME: 2356
-  response: 7E80562F41F0934
+    DEFENDER_RUN_TIME: 2578
+  response: 7E80562F41F0A12

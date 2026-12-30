@@ -4,8 +4,8 @@ test_cases:
     DEFENDER_LOAD_ABS: 0
   response: 7E80562F4430000
 - expected_values:
-    DEFENDER_LOAD_ABS: 97.2549
-  response: 7E80562F44300F8
+    DEFENDER_LOAD_ABS: 100
+  response: 7E80562F44300FF
 - expected_values:
-    DEFENDER_LOAD_ABS: 104.31373
-  response: 7E80562F443010A
+    DEFENDER_LOAD_ABS: 102.35294
+  response: 7E80562F4430105

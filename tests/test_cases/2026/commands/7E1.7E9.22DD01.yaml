@@ -9,3 +9,21 @@ test_cases:
 - expected_values:
     DEFENDER_DD01_RAW: 17634
   response: 7E90662DD010044E2
+- expected_values:
+    DEFENDER_DD01_RAW: 17638
+  response: 7E90662DD010044E6
+- expected_values:
+    DEFENDER_DD01_RAW: 17645
+  response: 7E90662DD010044ED
+- expected_values:
+    DEFENDER_DD01_RAW: 17649
+  response: 7E90662DD010044F1
+- expected_values:
+    DEFENDER_DD01_RAW: 17660
+  response: 7E90662DD010044FC
+- expected_values:
+    DEFENDER_DD01_RAW: 17670
+  response: 7E90662DD01004506
+- expected_values:
+    DEFENDER_DD01_RAW: 17674
+  response: 7E90662DD0100450A

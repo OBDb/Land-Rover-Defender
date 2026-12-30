@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_COOLANT_TEMP: 10
   response: 7E80462F40532
 - expected_values:
-    DEFENDER_COOLANT_TEMP: 93
-  response: 7E80462F40585
+    DEFENDER_COOLANT_TEMP: 94
+  response: 7E80462F40586

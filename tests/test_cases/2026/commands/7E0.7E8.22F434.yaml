@@ -1,9 +1,17 @@
 command_id: 7E0.7E8.22F434
 test_cases:
 - expected_values:
+    DEFENDER_O2_CURRENT: -0.21484
+    DEFENDER_O2_LAMBDA: 0.91443
+  response: 7E80762F434750C7FC9
+- expected_values:
     DEFENDER_O2_CURRENT: -0.00391
     DEFENDER_O2_LAMBDA: 1.00046
   response: 7E80762F434800F7FFF
+- expected_values:
+    DEFENDER_O2_CURRENT: 0.25391
+    DEFENDER_O2_LAMBDA: 1.27359
+  response: 7E80762F434A3058041
 - expected_values:
     DEFENDER_O2_CURRENT: 0.65234
     DEFENDER_O2_LAMBDA: 1.9999

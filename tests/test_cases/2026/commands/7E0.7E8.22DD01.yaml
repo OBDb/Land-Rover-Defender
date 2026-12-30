@@ -4,14 +4,8 @@ test_cases:
     DEFENDER_ODO_ECM: 17612
   response: 7E80662DD010044CC
 - expected_values:
-    DEFENDER_ODO_ECM: 17624
-  response: 7E80662DD010044D8
+    DEFENDER_ODO_ECM: 17656
+  response: 7E80662DD010044F8
 - expected_values:
-    DEFENDER_ODO_ECM: 17630
-  response: 7E80662DD010044DE
-- expected_values:
-    DEFENDER_ODO_ECM: 17634
-  response: 7E80662DD010044E2
-- expected_values:
-    DEFENDER_ODO_ECM: 17637
-  response: 7E80662DD010044E5
+    DEFENDER_ODO_ECM: 17665
+  response: 7E80662DD01004501

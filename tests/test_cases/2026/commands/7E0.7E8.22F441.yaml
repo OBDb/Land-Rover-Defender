@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.22F441
 test_cases:
 - expected_values:
+    DEFENDER_MONITOR_THIS_CYCLE: 969570
+  response: 7E80762F441000ECB62
+- expected_values:
     DEFENDER_MONITOR_THIS_CYCLE: 969571
   response: 7E80762F441000ECB63
+- expected_values:
+    DEFENDER_MONITOR_THIS_CYCLE: 969698
+  response: 7E80762F441000ECBE2
 - expected_values:
     DEFENDER_MONITOR_THIS_CYCLE: 969699
   response: 7E80762F441000ECBE3

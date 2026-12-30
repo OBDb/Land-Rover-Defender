@@ -4,14 +4,26 @@ test_cases:
     DEFENDER_CABIN_T: 4
   response: 7E90462DD042C
 - expected_values:
+    DEFENDER_CABIN_T: 8
+  response: 7E90462DD0430
+- expected_values:
     DEFENDER_CABIN_T: 10
   response: 7E90462DD0432
 - expected_values:
     DEFENDER_CABIN_T: 16
   response: 7E90462DD0438
 - expected_values:
+    DEFENDER_CABIN_T: 19
+  response: 7E90462DD043B
+- expected_values:
+    DEFENDER_CABIN_T: 23
+  response: 7E90462DD043F
+- expected_values:
     DEFENDER_CABIN_T: 24
   response: 7E90462DD0440
+- expected_values:
+    DEFENDER_CABIN_T: 25
+  response: 7E90462DD0441
 - expected_values:
     DEFENDER_CABIN_T: 26
   response: 7E90462DD0442

@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_IAT: 5
   response: 7E80462F40F2D
 - expected_values:
-    DEFENDER_IAT: 16
-  response: 7E80462F40F38
+    DEFENDER_IAT: 17
+  response: 7E80462F40F39

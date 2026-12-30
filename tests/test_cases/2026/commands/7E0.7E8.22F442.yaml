@@ -7,8 +7,8 @@ test_cases:
     DEFENDER_ECM_BAT_V: 14.34
   response: 7E80562F4423804
 - expected_values:
-    DEFENDER_ECM_BAT_V: 14.7
-  response: 7E80562F442396C
+    DEFENDER_ECM_BAT_V: 14.62
+  response: 7E80562F442391C
 - expected_values:
     DEFENDER_ECM_BAT_V: 14.84
   response: 7E80562F44239F8

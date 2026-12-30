@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F40B
 test_cases:
 - expected_values:
-    DEFENDER_MAP: 77
-  response: 7E80462F40B4D
+    DEFENDER_MAP: 52
+  response: 7E80462F40B34
 - expected_values:
-    DEFENDER_MAP: 185
-  response: 7E80462F40BB9
+    DEFENDER_MAP: 224
+  response: 7E80462F40BE0
