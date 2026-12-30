@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F411
 test_cases:
 - expected_values:
-    DEFENDER_THROTTLE_POS: 17.64706
-  response: 7E80462F4112D
+    DEFENDER_THROTTLE_POS: 17.2549
+  response: 7E80462F4112C
 - expected_values:
     DEFENDER_THROTTLE_POS: 92.54902
   response: 7E80462F411EC

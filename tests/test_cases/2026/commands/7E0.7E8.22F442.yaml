@@ -1,23 +1,14 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
-    DEFENDER_ECM_BAT_V: 12.32
-  response: 7E80562F4423020
-- expected_values:
-    DEFENDER_ECM_BAT_V: 14.28
-  response: 7E80562F44237C8
-- expected_values:
-    DEFENDER_ECM_BAT_V: 14.3
-  response: 7E80562F44237DC
+    DEFENDER_ECM_BAT_V: 12.04
+  response: 7E80562F4422F08
 - expected_values:
     DEFENDER_ECM_BAT_V: 14.34
   response: 7E80562F4423804
 - expected_values:
-    DEFENDER_ECM_BAT_V: 14.36
-  response: 7E80562F4423818
+    DEFENDER_ECM_BAT_V: 14.7
+  response: 7E80562F442396C
 - expected_values:
-    DEFENDER_ECM_BAT_V: 14.4
-  response: 7E80562F4423840
-- expected_values:
-    DEFENDER_ECM_BAT_V: 14.42
-  response: 7E80562F4423854
+    DEFENDER_ECM_BAT_V: 14.84
+  response: 7E80562F44239F8

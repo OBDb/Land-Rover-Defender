@@ -13,5 +13,8 @@ test_cases:
     DEFENDER_ENG_TQ: 12
   response: 7E90462D9E01C
 - expected_values:
+    DEFENDER_ENG_TQ: 36
+  response: 7E90462D9E022
+- expected_values:
     DEFENDER_ENG_TQ: 164
   response: 7E90462D9E042

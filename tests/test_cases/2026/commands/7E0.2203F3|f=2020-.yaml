@@ -1,8 +1,8 @@
 command_id: 7E0.2203F3|f=2020-
 test_cases:
 - expected_values:
-    DEFENDER_SUMP_OIL_T: 21
-  response: 7E8046203F33D
+    DEFENDER_SUMP_OIL_T: 7
+  response: 7E8046203F32F
 - expected_values:
     DEFENDER_SUMP_OIL_T: 96
   response: 7E8046203F388
