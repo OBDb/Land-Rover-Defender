@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_BATTERY_T_MIN: -13.5
   response: 7EC0462490635
 - expected_values:
-    DEFENDER_BATTERY_T_MIN: 9
-  response: 7EC0462490662
+    DEFENDER_BATTERY_T_MIN: 10.5
+  response: 7EC0462490665

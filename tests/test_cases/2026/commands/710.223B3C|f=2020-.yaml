@@ -4,5 +4,8 @@ test_cases:
     DEFENDER_SUSPENSION_HEIGHT: 1
   response: 71804623B3C01
 - expected_values:
+    DEFENDER_SUSPENSION_HEIGHT: 2
+  response: 71804623B3C02
+- expected_values:
     DEFENDER_SUSPENSION_HEIGHT: 4
   response: 71804623B3C04

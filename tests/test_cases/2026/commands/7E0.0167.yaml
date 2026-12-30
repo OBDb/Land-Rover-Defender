@@ -1,11 +1,11 @@
 command_id: 7E0.0167
 test_cases:
 - expected_values:
-    ECT_1: 8
+    ECT_1: 7
     ECT_1_SUP: 1
-    ECT_2: 91
+    ECT_2: 89
     ECT_2_SUP: 1
-  response: '7E8054167033083'
+  response: 7E8054167032F81
 - expected_values:
     ECT_1: 8
     ECT_1_SUP: 1

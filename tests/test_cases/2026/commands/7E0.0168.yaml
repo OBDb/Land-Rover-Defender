@@ -3,15 +3,15 @@ test_cases:
 - expected_values:
     IAT_11: 10
     IAT_11_SUP: 1
-    IAT_12: 44
+    IAT_12: 39
     IAT_12_SUP: 1
-    IAT_13: 35
+    IAT_13: 34
     IAT_13_SUP: 1
     IAT_21_SUP: 0
     IAT_22_SUP: 0
     IAT_23_SUP: 0
   response: |-
-    7E8100941680732544B
+    7E81009416807324F4A
     7E82100000000000000
 - expected_values:
     IAT_11: 11
@@ -25,6 +25,19 @@ test_cases:
     IAT_23_SUP: 0
   response: |-
     7E81009416807335942
+    7E82100000000000000
+- expected_values:
+    IAT_11: 14
+    IAT_11_SUP: 1
+    IAT_12: 72
+    IAT_12_SUP: 1
+    IAT_13: 35
+    IAT_13_SUP: 1
+    IAT_21_SUP: 0
+    IAT_22_SUP: 0
+    IAT_23_SUP: 0
+  response: |-
+    7E8100941680736704B
     7E82100000000000000
 - expected_values:
     IAT_11: 36
@@ -54,17 +67,4 @@ test_cases:
     IAT_23_SUP: 0
   response: |-
     7E810094168074E6255
-    7E82100000000000000
-- expected_values:
-    IAT_11: 38
-    IAT_11_SUP: 1
-    IAT_12: 65
-    IAT_12_SUP: 1
-    IAT_13: 47
-    IAT_13_SUP: 1
-    IAT_21_SUP: 0
-    IAT_22_SUP: 0
-    IAT_23_SUP: 0
-  response: |-
-    7E810094168074E6957
     7E82100000000000000
