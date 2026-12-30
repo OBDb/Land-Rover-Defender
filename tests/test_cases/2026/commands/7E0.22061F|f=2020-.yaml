@@ -7,8 +7,8 @@ test_cases:
     DEFENDER_DPF_SOOT_MASS: 4.6891
   response: 7E80562061F0C01
 - expected_values:
-    DEFENDER_DPF_SOOT_MASS: 8.97993
-  response: 7E80562061F16FD
+    DEFENDER_DPF_SOOT_MASS: 7.41894
+  response: 7E80562061F12FE
 - expected_values:
     DEFENDER_DPF_SOOT_MASS: 23.83917
   response: 7E80562061F3D07

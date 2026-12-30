@@ -1,6 +1,9 @@
 command_id: 710.223B06|f=2020-
 test_cases:
 - expected_values:
+    DEFENDER_SUSPENSION_PRES_RL: 30.4
+  response: 71805623B060098
+- expected_values:
     DEFENDER_SUSPENSION_PRES_RL: 31.2
   response: 71805623B06009C
 - expected_values:
@@ -13,5 +16,14 @@ test_cases:
     DEFENDER_SUSPENSION_PRES_RL: 40
   response: 71805623B0600C8
 - expected_values:
+    DEFENDER_SUSPENSION_PRES_RL: 40.6
+  response: 71805623B0600CB
+- expected_values:
     DEFENDER_SUSPENSION_PRES_RL: 41
   response: 71805623B0600CD
+- expected_values:
+    DEFENDER_SUSPENSION_PRES_RL: 43.2
+  response: 71805623B0600D8
+- expected_values:
+    DEFENDER_SUSPENSION_PRES_RL: 5.2
+  response: 71805623B06011A

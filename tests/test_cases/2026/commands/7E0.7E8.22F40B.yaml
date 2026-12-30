@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_MAP: 52
   response: 7E80462F40B34
 - expected_values:
-    DEFENDER_MAP: 230
-  response: 7E80462F40BE6
+    DEFENDER_MAP: 255
+  response: 7E80462F40BFF

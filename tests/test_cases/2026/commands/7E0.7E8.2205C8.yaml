@@ -2,10 +2,10 @@ command_id: 7E0.7E8.2205C8
 test_cases:
 - expected_values:
     DEFENDER_EGR_LOW_P: 0
-  response: 7E8056205C80002
+  response: 7E8056205C80000
 - expected_values:
     DEFENDER_EGR_LOW_P: 0
   response: 7E8056205C800FE
 - expected_values:
     DEFENDER_EGR_LOW_P: 0.01
-  response: 7E8056205C8FFF8
+  response: 7E8056205C8FFF4

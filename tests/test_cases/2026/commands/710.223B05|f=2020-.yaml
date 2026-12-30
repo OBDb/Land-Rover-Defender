@@ -7,8 +7,17 @@ test_cases:
     DEFENDER_SUSPENSION_PRES_RR: 31.6
   response: 71805623B05009E
 - expected_values:
+    DEFENDER_SUSPENSION_PRES_RR: 32.4
+  response: 71805623B0500A2
+- expected_values:
+    DEFENDER_SUSPENSION_PRES_RR: 39.2
+  response: 71805623B0500C4
+- expected_values:
     DEFENDER_SUSPENSION_PRES_RR: 39.8
   response: 71805623B0500C7
 - expected_values:
     DEFENDER_SUSPENSION_PRES_RR: 40.6
   response: 71805623B0500CB
+- expected_values:
+    DEFENDER_SUSPENSION_PRES_RR: 3.8
+  response: 71805623B050113

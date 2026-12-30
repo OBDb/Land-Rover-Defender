@@ -4,8 +4,8 @@ test_cases:
     DEFENDER_RPM: 0
   response: 7E80562F40C0000
 - expected_values:
-    DEFENDER_RPM: 959
-  response: 7E80562F40C0EFC
+    DEFENDER_RPM: 1023.5
+  response: 7E80562F40C0FFE
 - expected_values:
-    DEFENDER_RPM: 1925
-  response: 7E80562F40C1E14
+    DEFENDER_RPM: 2129.5
+  response: 7E80562F40C2146
