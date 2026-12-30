@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F423
 test_cases:
 - expected_values:
-    DEFENDER_FUEL_RAIL_GAUGE_P: 1640
-  response: 7E80562F42300A4
+    DEFENDER_FUEL_RAIL_GAUGE_P: 1300
+  response: 7E80562F4230082
 - expected_values:
     DEFENDER_FUEL_RAIL_GAUGE_P: 33180
   response: 7E80562F4230CF6

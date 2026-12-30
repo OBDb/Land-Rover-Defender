@@ -1,6 +1,9 @@
 command_id: 753.22DD02|f=2020-
 test_cases:
 - expected_values:
+    DEFENDER_12V_BATTERY: 12.25
+  response: 75B0462DD0231
+- expected_values:
     DEFENDER_12V_BATTERY: 12.5
   response: 75B0462DD0232
 - expected_values:
@@ -13,8 +16,17 @@ test_cases:
     DEFENDER_12V_BATTERY: 14.75
   response: 75B0462DD023B
 - expected_values:
+    DEFENDER_12V_BATTERY: 15
+  response: 75B0462DD023C
+- expected_values:
+    DEFENDER_12V_BATTERY: 12.25
+  response: 7E80462DD0231
+- expected_values:
     DEFENDER_12V_BATTERY: 12.5
   response: 7E80462DD0232
 - expected_values:
     DEFENDER_12V_BATTERY: 14.5
   response: 7E80462DD023A
+- expected_values:
+    DEFENDER_12V_BATTERY: 15
+  response: 7E80462DD023C

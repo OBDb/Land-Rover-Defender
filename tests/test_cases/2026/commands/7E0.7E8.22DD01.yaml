@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     DEFENDER_ODO_ECM: 17634
   response: 7E80662DD010044E2
+- expected_values:
+    DEFENDER_ODO_ECM: 17637
+  response: 7E80662DD010044E5

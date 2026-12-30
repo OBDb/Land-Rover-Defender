@@ -5,4 +5,7 @@ test_cases:
   response: 7E80562063500BC
 - expected_values:
     DEFENDER_DPF_SOOT: 0
-  response: 7E80562063500E1
+  response: 7E80562063500D3
+- expected_values:
+    DEFENDER_DPF_SOOT: 0
+  response: 7E80562063500F6

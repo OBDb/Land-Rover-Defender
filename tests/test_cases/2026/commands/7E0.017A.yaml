@@ -11,14 +11,14 @@ test_cases:
     7E81009417A01000000
     7E82100000000000000
 - expected_values:
-    DPF1_DP: 7.67
+    DPF1_DP: 2.55
     DPF1_DP_SUP: 1
     DPF1_INP: 0
     DPF1_INP_SUP: 0
     DPF1_OUTP: 0
     DPF1_OUTP_SUP: 0
   response: |-
-    7E81009417A0102FF00
+    7E81009417A0100FF00
     7E82100000000000000
 - expected_values:
     DPF1_DP: 24.87
