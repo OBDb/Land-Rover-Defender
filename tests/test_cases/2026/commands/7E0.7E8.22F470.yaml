@@ -21,6 +21,11 @@ test_cases:
     7E8100D62F4703F0CF6
     7E8210CF80CCC0CD602
 - expected_values:
+    DEFENDER_BOOST_A: 106.09375
+  response: |-
+    7E8100D62F4703F0D29
+    7E8210D430CC90CF002
+- expected_values:
     DEFENDER_BOOST_A: 107.4375
   response: |-
     7E8100D62F4703F0D49
@@ -48,8 +53,8 @@ test_cases:
 - expected_values:
     DEFENDER_BOOST_A: 130.96875
   response: |-
-    7E8100D62F4703F1626
-    7E821105F0DF90DAD02
+    7E8100D62F4703F1040
+    7E821105F0CF00D0E02
 - expected_values:
     DEFENDER_BOOST_A: 208.9375
   response: |-

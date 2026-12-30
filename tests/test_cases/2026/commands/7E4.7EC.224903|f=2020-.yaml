@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     DEFENDER_HVB_CELL_V_MAX: 3317
   response: 7EC056249030CF5
+- expected_values:
+    DEFENDER_HVB_CELL_V_MAX: 3550
+  response: 7EC056249030DDE

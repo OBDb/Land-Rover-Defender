@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_FUEL_LEVEL: 0
   response: 7E80462F42F00
 - expected_values:
-    DEFENDER_FUEL_LEVEL: 59.21569
-  response: 7E80462F42F97
+    DEFENDER_FUEL_LEVEL: 97.2549
+  response: 7E80462F42FF8

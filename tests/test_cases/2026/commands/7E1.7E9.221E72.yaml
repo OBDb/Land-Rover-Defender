@@ -4,8 +4,14 @@ test_cases:
     DEFENDER_TURBINE_SPD: 0
   response: 7E904621E7200
 - expected_values:
+    DEFENDER_TURBINE_SPD: 608
+  response: 7E904621E7213
+- expected_values:
     DEFENDER_TURBINE_SPD: 640
   response: 7E904621E7214
+- expected_values:
+    DEFENDER_TURBINE_SPD: 864
+  response: 7E904621E721B
 - expected_values:
     DEFENDER_TURBINE_SPD: 896
   response: 7E904621E721C
