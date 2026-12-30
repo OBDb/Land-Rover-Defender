@@ -168,7 +168,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03DD"}, "freq": 1, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_BOOST_P_ACTUATOR", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Boost pressure actuator - controlled output"}
+    {"id": "DEFENDER_BOOST_P_ACTUATOR", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Boost pressure actuator - controlled output"},
+    {"id": "DEFENDER_BOOST_P_ACTUATOR_SIGNED_RAW", "path": "Engine", "fmt": { "len": 16, "min": -32768, "max": 32767, "sign": true, "unit": "scalar" }, "name": "Boost pressure actuator signed raw output", "description": "On a 2026 Defender D200, the signed interpretation avoids large unsigned wrap-around discontinuities in recorded replies. Physical scaling remains unverified."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03DF"}, "freq": 1, "dbgfilter": { "to": 2022, "years": [2024], "from": 2026 },
   "signals": [
