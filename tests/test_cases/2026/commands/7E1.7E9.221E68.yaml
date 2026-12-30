@@ -4,8 +4,26 @@ test_cases:
     DEFENDER_TRANS_OUTPUT_SHFT: 0
   response: 7E904621E6800
 - expected_values:
+    DEFENDER_TRANS_OUTPUT_SHFT: 288
+  response: 7E904621E6809
+- expected_values:
+    DEFENDER_TRANS_OUTPUT_SHFT: 416
+  response: 7E904621E680D
+- expected_values:
     DEFENDER_TRANS_OUTPUT_SHFT: 576
   response: 7E904621E6812
 - expected_values:
+    DEFENDER_TRANS_OUTPUT_SHFT: 800
+  response: 7E904621E6819
+- expected_values:
     DEFENDER_TRANS_OUTPUT_SHFT: 1152
   response: 7E904621E6824
+- expected_values:
+    DEFENDER_TRANS_OUTPUT_SHFT: 1216
+  response: 7E904621E6826
+- expected_values:
+    DEFENDER_TRANS_OUTPUT_SHFT: 1472
+  response: 7E904621E682E
+- expected_values:
+    DEFENDER_TRANS_OUTPUT_SHFT: 1568
+  response: 7E904621E6831

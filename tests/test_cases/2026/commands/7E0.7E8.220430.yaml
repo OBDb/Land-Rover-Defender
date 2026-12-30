@@ -5,10 +5,10 @@ test_cases:
   response: '7E8056204300050'
 - expected_values:
     DEFENDER_EXH_GAS_VOLUMETRIC: 1.96078
-  response: '7E8056204300502'
+  response: '7E8056204300500'
 - expected_values:
     DEFENDER_EXH_GAS_VOLUMETRIC: 1.96078
   response: 7E80562043005FF
 - expected_values:
-    DEFENDER_EXH_GAS_VOLUMETRIC: 5.09804
-  response: 7E8056204300D05
+    DEFENDER_EXH_GAS_VOLUMETRIC: 5.4902
+  response: 7E8056204300E2C

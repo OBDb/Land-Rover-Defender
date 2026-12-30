@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_LOAD_CALC: 0
   response: 7E80462F40400
 - expected_values:
-    DEFENDER_LOAD_CALC: 40.39216
-  response: 7E80462F40467
+    DEFENDER_LOAD_CALC: 48.23529
+  response: 7E80462F4047B

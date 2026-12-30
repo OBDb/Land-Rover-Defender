@@ -1,20 +1,11 @@
 command_id: 7E4.7EC.224904|f=2020-
 test_cases:
 - expected_values:
-    DEFENDER_HVB_CELL_V_MIN: 3252
-  response: 7EC056249040CB4
-- expected_values:
-    DEFENDER_HVB_CELL_V_MIN: 3263
-  response: 7EC056249040CBF
-- expected_values:
-    DEFENDER_HVB_CELL_V_MIN: 3273
-  response: 7EC056249040CC9
-- expected_values:
-    DEFENDER_HVB_CELL_V_MIN: 3282
-  response: 7EC056249040CD2
-- expected_values:
-    DEFENDER_HVB_CELL_V_MIN: 3284
-  response: 7EC056249040CD4
+    DEFENDER_HVB_CELL_V_MIN: 3191
+  response: 7EC056249040C77
 - expected_values:
     DEFENDER_HVB_CELL_V_MIN: 3285
   response: 7EC056249040CD5
+- expected_values:
+    DEFENDER_HVB_CELL_V_MIN: 3472
+  response: 7EC056249040D90

@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22F401
 test_cases:
 - expected_values:
+    DEFENDER_MONITOR_STATUS: 977696
+  response: 7E80762F401000EEB20
+- expected_values:
     DEFENDER_MONITOR_STATUS: 977697
   response: 7E80762F401000EEB21
