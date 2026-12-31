@@ -2,13 +2,10 @@ command_id: 7E0.7E8.220430
 test_cases:
 - expected_values:
     DEFENDER_EXH_GAS_VOLUMETRIC: 0
-  response: '7E8056204300050'
+  response: '7E8056204300000'
 - expected_values:
-    DEFENDER_EXH_GAS_VOLUMETRIC: 1.17647
-  response: '7E8056204300300'
-- expected_values:
-    DEFENDER_EXH_GAS_VOLUMETRIC: 1.96078
-  response: 7E80562043005FF
+    DEFENDER_EXH_GAS_VOLUMETRIC: 0.39216
+  response: 7E80562043001FF
 - expected_values:
     DEFENDER_EXH_GAS_VOLUMETRIC: 7.05882
   response: '7E8056204301212'

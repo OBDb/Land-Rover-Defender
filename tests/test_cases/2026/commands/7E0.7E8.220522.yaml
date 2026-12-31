@@ -4,5 +4,5 @@ test_cases:
     DEFENDER_FUEL_T: 6
   response: 7E8046205222E
 - expected_values:
-    DEFENDER_FUEL_T: 41
-  response: '7E80462052251'
+    DEFENDER_FUEL_T: 45
+  response: '7E80462052255'
