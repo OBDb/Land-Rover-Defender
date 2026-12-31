@@ -62,19 +62,19 @@ test_cases:
     7E821D00CA30CC30200
 - expected_values:
     BP_A: BP_A_CL
-    BP_A_ACT: 91.46875
+    BP_A_ACT: 100.65625
     BP_A_ACT_SUP: 1
-    BP_A_CMD: 102.28125
+    BP_A_CMD: 102
     BP_A_CMD_SUP: 1
     BP_A_SUP: 1
-    BP_B_ACT: 102.28125
+    BP_B_ACT: 101.625
     BP_B_ACT_SUP: 1
-    BP_B_CMD: 101.5
+    BP_B_CMD: 100.5
     BP_B_CMD_SUP: 1
     BP_B_SUP: 1
   response: |-
-    7E8100C41703F0CC90B
-    7E8216F0CB00CC90200
+    7E8100C41703F0CC00C
+    7E821950C900CB40200
 - expected_values:
     BP_A: BP_A_CL
     BP_A_ACT: 87.96875
