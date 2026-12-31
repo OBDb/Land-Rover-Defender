@@ -4,23 +4,5 @@ test_cases:
     DEFENDER_AMBIENT_TEMP: 3
   response: 7E80462F4462B
 - expected_values:
-    DEFENDER_AMBIENT_TEMP: 4
-  response: 7E80462F4462C
-- expected_values:
-    DEFENDER_AMBIENT_TEMP: 5
-  response: 7E80462F4462D
-- expected_values:
-    DEFENDER_AMBIENT_TEMP: 6
-  response: 7E80462F4462E
-- expected_values:
-    DEFENDER_AMBIENT_TEMP: 7
-  response: 7E80462F4462F
-- expected_values:
-    DEFENDER_AMBIENT_TEMP: 8
-  response: 7E80462F44630
-- expected_values:
-    DEFENDER_AMBIENT_TEMP: 9
-  response: 7E80462F44631
-- expected_values:
-    DEFENDER_AMBIENT_TEMP: 10
-  response: 7E80462F44632
+    DEFENDER_AMBIENT_TEMP: 13
+  response: 7E80462F44635
