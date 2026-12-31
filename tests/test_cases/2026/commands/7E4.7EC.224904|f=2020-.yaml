@@ -7,5 +7,5 @@ test_cases:
     DEFENDER_HVB_CELL_V_MIN: 3319
   response: 7EC056249040CF7
 - expected_values:
-    DEFENDER_HVB_CELL_V_MIN: 3472
-  response: 7EC056249040D90
+    DEFENDER_HVB_CELL_V_MIN: 3338
+  response: 7EC056249040D0A
