@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     DEFENDER_WARMUPS: 11
   response: 7E80462F4300B
+- expected_values:
+    DEFENDER_WARMUPS: 12
+  response: 7E80462F4300C

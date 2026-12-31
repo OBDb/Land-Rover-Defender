@@ -1,15 +1,20 @@
 command_id: 7E0.7E8.22F470
 test_cases:
 - expected_values:
-    DEFENDER_BOOST_A: 86.09375
+    DEFENDER_BOOST_A: 99.84375
   response: |-
-    7E8100D62F4703F0CAC
-    7E8210AC30C990CBE02
+    7E8100D62F4703F0CA6
+    7E8210C7B0C930CA402
 - expected_values:
     DEFENDER_BOOST_A: 95.09375
   response: |-
     7E8100D62F4703F0CAC
     7E8210BE30C990CAF02
+- expected_values:
+    DEFENDER_BOOST_A: 98.84375
+  response: |-
+    7E8100D62F4703F0CAC
+    7E8210C5B0C930CA002
 - expected_values:
     DEFENDER_BOOST_A: 85.90625
   response: |-
@@ -20,11 +25,6 @@ test_cases:
   response: |-
     7E8100D62F4703F0CB3
     7E8210AEF0C9C0CB402
-- expected_values:
-    DEFENDER_BOOST_A: 92.21875
-  response: |-
-    7E8100D62F4703F0CB3
-    7E8210B870C9C0CB002
 - expected_values:
     DEFENDER_BOOST_A: 91.5
   response: |-
