@@ -122,19 +122,19 @@ test_cases:
     7E821890D360CF60200
 - expected_values:
     BP_A: BP_A_CL
-    BP_A_ACT: 179.25
+    BP_A_ACT: 165.625
     BP_A_ACT_SUP: 1
-    BP_A_CMD: 176
+    BP_A_CMD: 160
     BP_A_CMD_SUP: 1
     BP_A_SUP: 1
-    BP_B_ACT: 108.5625
+    BP_B_ACT: 103.5625
     BP_B_ACT_SUP: 1
-    BP_B_CMD: 107.1875
+    BP_B_CMD: 104.78125
     BP_B_CMD_SUP: 1
     BP_B_SUP: 1
   response: |-
-    7E8100C41703F160016
-    7E821680D660D920200
+    7E8100C41703F140014
+    7E821B40D190CF20200
 - expected_values:
     BP_A: BP_A_CL
     BP_A_ACT: 212.1875
