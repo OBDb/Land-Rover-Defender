@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220415
 test_cases:
 - expected_values:
-    DEFENDER_EOP: 99
-  response: '7E8056204150063'
+    DEFENDER_EOP: 98
+  response: '7E8056204150062'
 - expected_values:
     DEFENDER_EOP: 255
   response: 7E80562041500FF
