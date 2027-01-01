@@ -1,7 +1,7 @@
 command_id: 7E0.0177
 test_cases:
 - expected_values:
-    CACT_11: 27
+    CACT_11: 12
     CACT_11_SUP: 1
     CACT_12: -40
     CACT_12_SUP: 0
@@ -9,7 +9,7 @@ test_cases:
     CACT_21_SUP: 0
     CACT_22: -40
     CACT_22_SUP: 0
-  response: '7E80741770143000000'
+  response: '7E80741770134000000'
 - expected_values:
     CACT_11: 43
     CACT_11_SUP: 1
