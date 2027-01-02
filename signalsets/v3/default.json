@@ -8,23 +8,23 @@
   "commands": [
 { "hdr": "710", "cmd": {"22": "3B03"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_PRES_FR", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 51, "div": 5, "unit": "psi" }, "name": "Suspension pressure front right"}
+    {"id": "DEFENDER_SUSPENSION_PRES_FR", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "psi" }, "name": "Suspension pressure front right", "description": "Both data bytes vary with suspension height on the Defender L663. Decode as unsigned big-endian 16-bit. The existing psi scale of 0.2 per count is retained but has not been independently measured."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B04"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_PRES_FL", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 51, "div": 5, "unit": "psi" }, "name": "Suspension pressure front left"}
+    {"id": "DEFENDER_SUSPENSION_PRES_FL", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "psi" }, "name": "Suspension pressure front left", "description": "Both data bytes vary with suspension height on the Defender L663. Decode as unsigned big-endian 16-bit. The existing psi scale of 0.2 per count is retained but has not been independently measured."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B05"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_PRES_RR", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 51, "div": 5, "unit": "psi" }, "name": "Suspension pressure rear right"}
+    {"id": "DEFENDER_SUSPENSION_PRES_RR", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "psi" }, "name": "Suspension pressure rear right", "description": "Both data bytes vary with suspension height on the Defender L663. Decode as unsigned big-endian 16-bit. The existing psi scale of 0.2 per count is retained but has not been independently measured."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B06"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_PRES_RL", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 51, "div": 5, "unit": "psi" }, "name": "Suspension pressure rear left"}
+    {"id": "DEFENDER_SUSPENSION_PRES_RL", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "psi" }, "name": "Suspension pressure rear left", "description": "Both data bytes vary with suspension height on the Defender L663. Decode as unsigned big-endian 16-bit. The existing psi scale of 0.2 per count is retained but has not been independently measured."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B3C"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_HEIGHT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height"}
+    {"id": "DEFENDER_SUSPENSION_HEIGHT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height mode", "description": "Observed on the Defender L663: 1 = normal height, 2 = off-road height, 4 = access height. The owner measured approximately +40 mm and -40 mm relative to normal with a tape measure, consistent with Off-Road 1 and Access. Other codes and Off-Road 2 were not verified; retain the raw mode value."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B4D"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
@@ -32,11 +32,11 @@
   ]},
 { "hdr": "710", "cmd": {"22": "3B71"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_HEIGHT_FRONT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height front"}
+    {"id": "DEFENDER_SUSPENSION_HEIGHT_FRONT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height front", "description": "Raw front height sensor reading. On the Defender L663, the value increases when the vehicle rises and decreases when it lowers. No universal conversion to millimeters has been verified."}
   ]},
 { "hdr": "710", "cmd": {"22": "3B72"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_SUSPENSION_HEIGHT_REAR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height rear"}
+    {"id": "DEFENDER_SUSPENSION_HEIGHT_REAR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Suspension height rear", "description": "Raw rear height sensor reading. On the Defender L663, the value decreases when the vehicle rises and increases when it lowers. No universal conversion to millimeters has been verified."}
   ]},
 { "hdr": "726", "dbg": true, "cmd": {"22": "FD2A"}, "freq": 1, "filter": { "from": 2020 },
   "signals": [
@@ -158,6 +158,10 @@
   "signals": [
     {"id": "DEFENDER_EXH_CAM_POS_ACTUATOR_B_1", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 0.00305, "mul": 19997, "div": 6553500, "unit": "offon" }, "name": "Exhaust camshaft position actuator, B - duty cycle bank 1"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0322"}, "freq": 1,
+  "signals": [
+    {"id": "DEFENDER_MAP_CORRECTED", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Corrected intake manifold absolute pressure", "suggestedMetric": "absoluteBoostPressure"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "033E"}, "freq": 1, "dbgfilter": { "to": 2022, "years": [2024], "from": 2026 },
   "signals": [
     {"id": "DEFENDER_BOOST_ABS_P_RAW", "path": "Engine", "fmt": { "len": 16, "max": 500, "mul": 100, "div": 13107, "unit": "kilopascal" }, "name": "Boost absolute pressure raw value"}
@@ -208,7 +212,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0434"}, "freq": 30, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_DIST_SINCE_DPF_REGEN", "path": "Trips", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Distance since last DPF regen"}
+    {"id": "DEFENDER_DIST_SINCE_DPF_REGEN", "path": "Trips", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Distance since last DPF regen", "description": "Recorded on a Defender D200 and an Evoque: empirical distance scaling of raw count times 0.0015 km matches odometer increments. The counter resets during DPF regeneration and is constant when stationary. Raw decoding is retained pending migration of recorded response expectations."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0489"}, "freq": 5,
+  "signals": [
+    {"id": "DEFENDER_RADIATOR_OUTLET_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Radiator outlet coolant temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "051C"}, "freq": 5, "dbgfilter": { "to": 2022, "years": [2024], "from": 2026 },
   "signals": [
@@ -250,6 +258,10 @@
     {"id": "DEFENDER_CAT_DAMAGE_OUTPUT_4",       "path": "Engine", "fmt": {"bix": 224, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Catalyst damage output counter, cylinder 4"},
     {"id": "DEFENDER_CAT_DAMAGE_OUTPUT_5",       "path": "Engine", "fmt": {"bix": 232, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Catalyst damage output counter, cylinder 5"},
     {"id": "DEFENDER_CAT_DAMAGE_OUTPUT_6",       "path": "Engine", "fmt": {"bix": 240, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Catalyst damage output counter, cylinder 6"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0542"}, "freq": 30,
+  "signals": [
+    {"id": "DEFENDER_DIST_SINCE_OIL_CHANGE", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since oil change"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0543"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
@@ -300,7 +312,9 @@
     {"id": "DEFENDER_QTY_CORR_CYL_1", "path": "Engine", "fmt": {           "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 1"},
     {"id": "DEFENDER_QTY_CORR_CYL_2", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 2"},
     {"id": "DEFENDER_QTY_CORR_CYL_3", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 3"},
-    {"id": "DEFENDER_QTY_CORR_CYL_4", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 4"}
+    {"id": "DEFENDER_QTY_CORR_CYL_4", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 4"},
+    {"id": "DEFENDER_QTY_CORR_CYL_5", "path": "Engine", "fmt": {"bix": 64, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 5"},
+    {"id": "DEFENDER_QTY_CORR_CYL_6", "path": "Engine", "fmt": {"bix": 80, "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Quantity correction for, cylinder 6"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1310"}, "freq": 5, "dbgfilter": { "to": 2022, "years": [2024], "from": 2026 },
   "signals": [
@@ -321,6 +335,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DD01"}, "freq": 600, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "DEFENDER_ODO_ECM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "nullmin": 0, "unit": "kilometers" }, "name": "Odometer"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DD02"}, "freq": 30,
+  "signals": [
+    {"id": "DEFENDER_ECM_SUPPLY_V", "path": "Battery", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "volts" }, "name": "Engine control module supply voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F401"}, "freq": 600, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
@@ -511,7 +529,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F467"}, "freq": 60, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
-    {"id": "DEFENDER_CAC_COOLANT_TEMP", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Charge cooler coolant temp", "description": "The AJ126 runs a separate low-temperature circuit for the supercharger intercooler. Over 135 paired samples this sat 11.7 C above ambient and 24 C below charge air temperature, which is where that circuit belongs. Sensor 1 of the same PID was dropped: it matched the engine coolant PID to 0.0 C. Layout and readings from the Rover Range Rover Velar."}
+    {"id": "DEFENDER_CAC_COOLANT_TEMP", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature, sensor 2", "description": "SAE J1979 PID 67 reports engine coolant temperatures. On the 2026 Defender D200, the second sensor byte agrees with F405 (engine coolant temperature), while the first agrees with 0489 (radiator outlet coolant temperature). Sensor assignment can vary by powertrain. The legacy signal ID and decoder are retained for compatibility."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F468"}, "freq": 120, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
@@ -637,6 +655,10 @@
 { "hdr": "7E4", "cmd": {"22": "DD04"}, "freq": 5, "filter": { "from": 2020 }, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
     {"id": "DEFENDER_CABIN_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cabin temperature"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "4801"}, "freq": 15,
+  "signals": [
+    {"id": "DEFENDER_BAT_SOC_4801", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 500, "unit": "percent" }, "name": "Battery state of charge", "suggestedMetric": "stateOfCharge"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "4903"}, "freq": 5, "filter": { "from": 2020 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2027 },
   "signals": [
